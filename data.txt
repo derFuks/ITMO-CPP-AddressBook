@@ -1,0 +1,6 @@
+FamilyMember|Элизабет Бэннет|lizzy.b@longbourn.com|Writer|Personal:+44 123 456 789;Work:+44 123 456 790|мама
+FamilyMember|Григорий Печерин|hero.time@mail.ru|Officer|Personal:+7 862 555 0101;Personal:+7 862 555 0102;Personal:+7 862 555 0103;Work:+7 862 555 0105;Personal:;Personal:;Personal:|
+Colleague|Форд Префект|ford.p@mail.ru|Journalist|Personal:+7 9992109900|Конец Света|Автор статей
+Classmate|Фродо Беггинс|ring.bearer@gmail.com|Историк|Personal:+1 555 123 456;Work:+1 555 123 500|Oxford|6001
+Colleague|Gandalf Grey|mithrandir@ya.ru|Чаровник|Work:+79990010102|Tolkien Inc.|DevOps
+Colleague|Майк Эрментраут|mike.e@itmo.ru|Секьюрити|Personal:+7 911 0010110|ITMO|Начильник службы безопасности
